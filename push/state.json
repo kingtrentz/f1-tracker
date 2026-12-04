@@ -11,6 +11,7 @@
  "sent": {
   "news:https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo": "2026-11-30T00:41:19-06:00",
   "news:https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo": "2026-11-29T00:32:18-06:00",
+  "news:https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo": "2026-12-04T11:37:55-06:00",
   "news:https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo": "2026-12-03T07:28:54-06:00",
   "news:https://www.bbc.co.uk/sport/formula1/articles/cqpv903y40jko": "2026-11-28T00:40:32-06:00",
   "news:https://www.bbc.co.uk/sport/formula1/articles/cqx2wxyk7343o": "2026-11-26T04:13:57-06:00",
@@ -19,6 +20,7 @@
   "news:https://www.bbc.co.uk/sport/formula1/articles/cxj05mv79z0do": "2026-11-25T12:28:53-06:00",
   "news:https://www.bbc.co.uk/sport/formula1/videos/c9772n2kg5d1o": "2026-11-24T02:21:42+00:00",
   "news:https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX": "2026-11-26T04:13:57-06:00",
+  "news:https://www.formula1.com/en/latest/article/are-we-set-for-a-mclaren-vs-red-bull-shootout-in-abu-dhabi.1rrRJdgboEw0URChQSjjRt": "2026-12-04T11:37:55-06:00",
   "news:https://www.formula1.com/en/latest/article/audis-italian-grand-prix-appeal-over-tsunoda-restart-decision-is-dismissed.53YK6RxY4GWQ0WvgCUm3xh": "2026-11-28T00:40:32-06:00",
   "news:https://www.formula1.com/en/latest/article/fp3-antonelli-and-mercedes-sweep-fastest-practice-times-in-qatar.1mqTYzM7bK8pChk9n7szdO": "2026-11-29T00:32:18-06:00",
   "news:https://www.formula1.com/en/latest/article/the-true-cost-of-russells-race-losing-damage-in-qatar.1MJUQE9fUOGsCbYJMhSHhU": "2026-11-30T06:22:26-06:00",
@@ -34,6 +36,8 @@
   "res:2026-22-Practice 3": "2026-11-28T10:23:58-06:00",
   "res:2026-22-Qualifying": "2026-11-28T14:20:33-06:00",
   "res:2026-22-Race": "2026-11-29T13:22:40-06:00",
+  "res:2026-23-Practice 1": "2026-12-04T11:37:55-06:00",
+  "res:2026-23-Practice 2": "2026-12-04T11:37:55-06:00",
   "start:2026-22-Practice 2": "2026-11-27T11:07:33-06:00",
   "start:2026-22-Practice 3": "2026-11-28T08:35:32-06:00"
  },
